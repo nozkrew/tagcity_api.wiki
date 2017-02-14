@@ -17,3 +17,7 @@ Pour lister les points d'interets
 Pour avoir un point d'interet avec l'id
 
     curl -i http://localhost/tagcity_api/web/app_dev.php/poi/1 -H "Authorization: Bearer YjY5YTYyYzA5M2RiMmRiNWI0OGU2MjhjMDQ0NjEzZDVhMDVhNjlhZDY5NGRjMmU2MzM2YWJhNTRhMDdiNDQxZQ"
+
+Pour avoir le nombre de point par point d’intérêt et par équipe
+
+    curl -i http://localhost/tagcity_api/web/app_dev.php/poi/1/team/1 -H "Authorization: Bearer MzI4OTA0YTJkMzIzNjUwMDYwNDViOGVlYTUyZDVjOTZmMjQ4ZGViNWI2ZDI2M2Q2OTUxZTgzZDgyNzJiZTdmZA"
